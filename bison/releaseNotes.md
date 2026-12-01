@@ -11,13 +11,15 @@
 - Improve backward compatibility of oversized function handling
 - Reduce contention around `JyAttribute.getAttr` to improve performance
 - Adapt tests to run behind a proxy
-- Switch to jakarta.servlet-api (from jakartaee-api)
+- Switch to `jakarta.servlet-api` (from `jakartaee-api`)
 - Use property `stdout.encoding` in place of `sun.stdout.encoding` where available
-- Enable codespell
+- Enable `codespell`
 - CI pipelines on latest ubuntu, mac and windows
 - Include the installer in the gradle build (without publishing)
-- Replace ant taskdefs in build.gradle
-- Replace a dozen nativ jffi stub jars with a single jar (jffi-1.4.7-native.jar)
+- Replace ant taskdefs in `build.gradle`
+- Replace a dozen native `jffi` stub jars with a single jar (`jffi-1.4.7-native.jar`)
+
+Contains all changes from the upstream 2.7.5 Release.
 
 
 ## Dependency Updates
