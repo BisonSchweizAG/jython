@@ -16,6 +16,8 @@
 - Enable codespell
 - CI pipelines on latest ubuntu, mac and windows
 - Include the installer in the gradle build (without publishing)
+- Replace ant taskdefs in build.gradle
+- Replace a dozen nativ jffi stub jars with a single jar (jffi-1.4.7-native.jar)
 
 
 ## Dependency Updates
@@ -27,15 +29,15 @@
 | bouncycastle     | 1.82            | 1.87           |
 | commons-compress | 1.27.1          | 1.28.0         |
 | commons-io       | 2.20.0          | 2.22.0         |
-| gradle           | 8.14.3          | 9.9.1          |
+| gradle           | 8.14.3          | 9.9.3          |
 | guava            | 33.5.0-jre      | 33.8.0-jre     |
 | icu4j            | 77.1            | 79.1           |
 | informix jdbc    | 15.0.0.2        | 15.0.1.4       |
 | jffi             | 1.3.14          | 1.4.7          |
-| jline            | 2.14.6          | 4.7.0          |
+| jline            | 2.14.6          | 4.7.1          |
 | jnr-constants    | 0.10.4          | 0.11.4         |
 | jnr-ffi          | 2.2.18          | 2.3.7          |
-| jnr-posix        | 3.1.21          | 3.2.8          |
+| jnr-posix        | 3.1.21          | 3.2.9          |
 | junit            | 4.13.2          | 6.1.13         |
-| netty            | 4.2.7.Final     | 4.2.20.Final   |
+| netty            | 4.2.7.Final     | 4.2.21.Final   |
 | ojdbc8           | 23.26.0.0.0     | 23.26.4.0.0    |
