@@ -18,6 +18,7 @@
 - Include the installer in the gradle build (without publishing)
 - Replace ant taskdefs in `build.gradle`
 - Replace a dozen native `jffi` stub jars with a single jar (`jffi-1.4.7-native.jar`)
+- Upgrade to junit 5 (Jupiter)
 
 Contains all changes from the upstream 2.7.5 Release.
 
