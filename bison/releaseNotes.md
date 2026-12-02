@@ -24,7 +24,7 @@ Contains all changes from the upstream 2.7.5 Release.
 
 ## Dependency Updates
 
-| Artifact         | Initial Version | Actual Version |
+| Artifact         | Initial Version | Current Version |
 | ---------------- | --------------  | -------------- |
 | ant              | 1.10.15         | 1.10.18        |
 | asm              | 9.9             | 9.11.1         |
