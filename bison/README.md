@@ -82,8 +82,10 @@ To execute - for example - `test_string.py`, the command line is as follows:
 # Artifactory Configuration & Credentials
 Authentication and repository endpoints can be configured using Gradle project properties (e.g. in `~/.gradle/gradle.properties` or via command-line `-P` flags):
 - Credentials:
-  - Gradle properties: `artifactoryUser` and `artifactoryPassword` (or `artifactoryToken`)
-- Custom Repository URLs (optional):
+  - Gradle properties: 
+    - `artifactoryUser`
+    - `artifactoryPassword` (or `artifactoryToken`)
+- Custom Repository URLs (optional, actually used url calculated/defaulted if not provided):
   - Gradle properties: `artifactoryUrl`, `artifactoryReleaseUrl`, `artifactorySnapshotUrl`
   - Defaults:
     - Release versions: `https://repo.bison-group.com:443/artifactory/ext-libs-local-modified/`
@@ -102,7 +104,7 @@ Authentication and repository endpoints can be configured using Gradle project p
 - `git tag -a v2.7.x -m "Jython version 2.7.x"`
 - `git push origin v2.7.x`
 - `./gradlew clean publishToArtifactory`
-  - This automatically packages and uploads all four release artifacts (`jython-2.7.x.jar`, `jython-2.7.x-sources.jar`, `jython-2.7.x-javadoc.jar`, and `jython-2.7.x.pom`) directly to Artifactory `ext-libs-local-modified/org/python/jython`.
+  - This automatically packages and uploads all four release artifacts (`jython-2.7.x.jar`, `jython-2.7.x-sources.jar`, `jython-2.7.x-javadoc.jar`, and `jython-2.7.x.pom`) directly to Artifactory.
 - prepare for the next version by increasing the patch version in `build.gradle`
 
 # TODO

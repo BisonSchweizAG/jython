@@ -741,7 +741,7 @@ publishing {
       }
       url = uri(project.findProperty('artifactoryUrl') ?: defaultUrl)
       credentials {
-        username = "otmar.humbel" //project.findProperty('artifactoryUser')
+        username = project.findProperty('artifactoryUser')
         password = project.findProperty('artifactoryPassword') ?: project.findProperty('artifactoryToken')
       }
     }
