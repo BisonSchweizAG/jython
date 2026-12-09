@@ -1,3 +1,33 @@
+# 2.7.20-SNAPSHOT
+
+## Changes (in no particular order)
+
+- 
+
+
+## Dependency Updates
+
+| Artifact         | Initial Version | Current Version |
+| ---------------- | --------------  | --------------- |
+| ant              | 1.10.18         |                 |
+| asm              | 9.11.1          |                 |
+| bouncycastle     | 1.87            |                 |
+| commons-compress | 1.28.0          |                 |
+| commons-io       | 2.22.0          |                 |
+| gradle           | 9.9.2           | 9.9.3           |
+| guava            | 33.8.0-jre      |                 |
+| icu4j            | 79.1            |                 |
+| informix jdbc    | 15.0.1.4        |                 |
+| jffi             | 1.4.7           |                 |
+| jline            | 4.7.1           |                 |
+| jnr-constants    | 0.11.4          |                 |
+| jnr-ffi          | 2.3.7           |                 |
+| jnr-posix        | 3.2.9           |                 |
+| junit            | 6.1.13          |                 |
+| netty            | 4.2.21.Final    |                 |
+| ojdbc8           | 23.26.4.0.0     |                 |
+
+
 # Release 2.7.19
 
 ## Changes (in no particular order)
@@ -32,7 +62,7 @@ Contains all changes from the upstream 2.7.5 Release.
 | bouncycastle     | 1.82            | 1.87           |
 | commons-compress | 1.27.1          | 1.28.0         |
 | commons-io       | 2.20.0          | 2.22.0         |
-| gradle           | 8.14.3          | 9.9.3          |
+| gradle           | 8.14.3          | 9.9.2          |
 | guava            | 33.5.0-jre      | 33.8.0-jre     |
 | icu4j            | 77.1            | 79.1           |
 | informix jdbc    | 15.0.0.2        | 15.0.1.4       |
