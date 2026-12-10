@@ -1,8 +1,8 @@
-# 2.7.20-SNAPSHOT
+# 2.7.20
 
 ## Changes (in no particular order)
 
-- 
+- added new Gradle task to publish snapshots and releases to Artifactory
 
 
 ## Dependency Updates
@@ -23,7 +23,7 @@
 | jnr-constants    | 0.11.4          |                 |
 | jnr-ffi          | 2.3.7           |                 |
 | jnr-posix        | 3.2.9           |                 |
-| junit            | 6.1.13          |                 |
+| junit            | 6.1.3          |                 |
 | netty            | 4.2.21.Final    |                 |
 | ojdbc8           | 23.26.4.0.0     |                 |
 
@@ -71,6 +71,6 @@ Contains all changes from the upstream 2.7.5 Release.
 | jnr-constants    | 0.10.4          | 0.11.4         |
 | jnr-ffi          | 2.2.18          | 2.3.7          |
 | jnr-posix        | 3.1.21          | 3.2.9          |
-| junit            | 4.13.2          | 6.1.13         |
+| junit            | 4.13.2          | 6.1.3         |
 | netty            | 4.2.7.Final     | 4.2.21.Final   |
 | ojdbc8           | 23.26.0.0.0     | 23.26.4.0.0    |
