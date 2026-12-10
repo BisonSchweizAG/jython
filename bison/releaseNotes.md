@@ -2,7 +2,7 @@
 
 ## Changes (in no particular order)
 
-- 
+- Improve coverage of version comparisons between gradle and ant
 
 
 ## Dependency Updates
