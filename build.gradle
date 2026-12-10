@@ -731,11 +731,31 @@ publishing {
       name = 'stagingRepo'
       url = layout.buildDirectory.dir("stagingRepo").get().asFile.toURI()
     }
+    maven {
+      name = 'artifactory'
+      def defaultUrl
+      if (version.endsWith('-SNAPSHOT')) {
+        defaultUrl = project.findProperty('artifactorySnapshotUrl') ?: 'https://repo.bison-group.com:443/artifactory/libs-snapshot-local/'
+      } else {
+        defaultUrl = project.findProperty('artifactoryReleaseUrl') ?: 'https://repo.bison-group.com:443/artifactory/ext-libs-local-modified/'
+      }
+      url = uri(project.findProperty('artifactoryUrl') ?: defaultUrl)
+      credentials {
+        username = project.findProperty('artifactoryUser')
+        password = project.findProperty('artifactoryPassword') ?: project.findProperty('artifactoryToken')
+      }
+    }
   }
 }
 
 // Ensure version computation/branding precedes any publication we use.
 publish.dependsOn(generateVersionInfo)
+
+tasks.register('publishToArtifactory') {
+  group = 'publishing'
+  description = 'Publishes main artifacts to the company Artifactory repository.'
+  dependsOn 'publishMainPublicationToArtifactoryRepository'
+}
 
 
 

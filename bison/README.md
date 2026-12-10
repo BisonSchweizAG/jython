@@ -79,27 +79,32 @@ To execute - for example - `test_string.py`, the command line is as follows:
   - `./jython` (or `jython.exe`)  
     - check the console behaviour
 
+# Artifactory Configuration & Credentials
+Authentication and repository endpoints can be configured using Gradle project properties (e.g. in `~/.gradle/gradle.properties` or via command-line `-P` flags):
+- Credentials:
+  - Gradle properties: 
+    - `artifactoryUser`
+    - `artifactoryPassword` (or `artifactoryToken`)
+- Custom Repository URLs (optional, actually used url calculated/defaulted if not provided):
+  - Gradle properties: `artifactoryUrl`, `artifactoryReleaseUrl`, `artifactorySnapshotUrl`
+  - Defaults:
+    - Release versions: `https://repo.bison-group.com:443/artifactory/ext-libs-local-modified/`
+    - Snapshot versions: `https://repo.bison-group.com:443/artifactory/libs-snapshot-local/`
+
 # Artifactory publishing of a SNAPSHOT
+- configure Artifactory credentials via `~/.gradle/gradle.properties` (or `-P` flags)
 - make sure that `-Xlint:unchecked` only spits out warnings in `PythonParser.java` (-> build.gradle)
-- `./gradlew clean publish`
-- rename `/build2/stagingRepo/org/python/jython/2.7.x-SNAPSHOT/jython-2.7.x-yyymmdd.hhmmss-1.pom` to `/build2/stagingRepo/org/python/jython/2.7.x-SNAPSHOT/jython-2.7.x-SNAPSHOT.pom`
-- copy `/build2/stagingRepo/org/python/jython/2.7.x-SNAPSHOT/jython-2.7.x-SNAPSHOT.pom` to `/build2/libs/jython-2.7.x-SNAPSHOT.pom`
-- deploy `/build2/libs/jython-2.7.x-SNAPSHOT.pom`
-- deploy `/build2/libs/jython-2.7.x-SNAPSHOT.jar` (adjust the `Group ID` to `org.python`)
-- deploy `/build2/libs/jython-2.7.x-SNAPSHOT-sources.jar` (adjust the `Group ID` to `org.python`, set `Classifier` to `sources`)
-- deploy `/build2/libs/jython-2.7.x-SNAPSHOT-javadoc.jar` (adjust the `Group ID` to `org.python`, set `Classifier` to `javadoc`)
+- `./gradlew clean publishToArtifactory`
+  - This automatically packages and uploads all snapshot artifacts (`.jar`, `-sources.jar`, `-javadoc.jar`, and `.pom`) with calculated snapshot timestamps directly to the snapshot repository.
 
 # Artifactory publishing of a final version
+- configure Artifactory credentials via `~/.gradle/gradle.properties` (or `-P` flags)
 - make sure that `-Xlint:unchecked` only spits out warnings in `PythonParser.java`
 - make sure your local copy is clean (`git status` should display `nothing to commit, working tree clean`)
 - `git tag -a v2.7.x -m "Jython version 2.7.x"`
 - `git push origin v2.7.x`
-- `./gradlew clean publish` (this creates all files correctly named in `build2/stagingRepo/org/python/jython/2.7.x`)
-- deploy to Artifactory: `ext-libs-local-modified/org/python/jython`
-  - deploy `jython-2.7.x.pom`
-  - deploy `jython-2.7.x.jar` (adjust the `Group ID` to `org.python`)
-  - deploy `jython-2.7.x-sources.jar` (adjust the `Group ID` to `org.python`, set `Classifier` to `sources`)
-  - deploy `jython-2.7.x-javadoc.jar` (adjust the `Group ID` to `org.python`, set `Classifier` to `javadoc`)
+- `./gradlew clean publishToArtifactory`
+  - This automatically packages and uploads all four release artifacts (`jython-2.7.x.jar`, `jython-2.7.x-sources.jar`, `jython-2.7.x-javadoc.jar`, and `jython-2.7.x.pom`) directly to Artifactory.
 - prepare for the next version by increasing the patch version in `build.gradle`
 
 # TODO
