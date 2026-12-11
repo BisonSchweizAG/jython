@@ -24,7 +24,7 @@
 | jnr-ffi          | 2.3.7           |                 |
 | jnr-posix        | 3.2.9           |                 |
 | junit            | 6.1.3          |                 |
-| netty            | 4.2.21.Final    |                 |
+| netty            | 4.2.21.Final    | 4.2.22.Final    |
 | ojdbc8           | 23.26.4.0.0     |                 |
 
 
