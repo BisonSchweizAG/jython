@@ -105,7 +105,7 @@ Authentication and repository endpoints can be configured using Gradle project p
 - `git push origin v2.7.x`
 - `./gradlew clean publishToArtifactory`
   - This automatically packages and uploads all four release artifacts (`jython-2.7.x.jar`, `jython-2.7.x-sources.jar`, `jython-2.7.x-javadoc.jar`, and `jython-2.7.x.pom`) directly to Artifactory.
-- prepare for the next version by increasing the patch version in `build.gradle`
+- prepare for the next version by increasing the `baseVersion` in `build.gradle` and by starting the next section in `releaseNotes.md`
 
 # TODO
 - replace `finalize()`
