@@ -116,7 +116,7 @@ def computeVersion(String baseVersion) {
         }.standardOutput.asText.get()
         def tags = tagOutput.readLines().collect { it.trim() }.findAll { !it.isEmpty() }
         // a matching tag on the HEAD commit results in a plain version
-        if (tags.contains('v' + baseVersion)) {
+        if (tags.contains('bisonrelease/' + baseVersion)) {
           return baseVersion
         }
       }
@@ -328,7 +328,7 @@ task generateVersionInfo(type: WriteProperties, description: 'Write the version 
     property('jython.build.git_branch', branch)
     println "  jython.build.git_branch = ${branch}"
 
-    // When tagged, the result is "tags/vX.Y.Zrc9", or whatever.
+    // When tagged, the result is "tags/bisonrelease/vX.Y.Z", or whatever.
     // When not, tagged it is the (short) revision number.
     def tag = 'git describe --all --always --dirty'.execute().text.split('\n', 2)[0]
     property('jython.build.git_tag', tag)
@@ -381,7 +381,7 @@ task generateVersionInfo(type: WriteProperties, description: 'Write the version 
     String release = "$major.$minor.$micro${L[level]}${serial?:''}"
 
     // Issue a message in case the current workspace is not ready for a release.
-    String expectTag = "tags/v$release"
+    String expectTag = "tags/bisonrelease/$release"
     String message = null;
     if (tag.endsWith('-dirty')) {
       message = 'Version-controlled files have been edited since the last commit'
@@ -402,10 +402,9 @@ task generateVersionInfo(type: WriteProperties, description: 'Write the version 
 
 
     // Rebuild the version with the snapshot suffix, even if not given originally.
-    def actualProjectVersion = "v${projectVersion}"
-    println "This build is for ${actualProjectVersion}."
+    println "This build is for ${projectVersion}."
 
-    property('jython.version', actualProjectVersion)
+    property('jython.version', projectVersion)
     property('jython.major_version', major)
     property('jython.minor_version', minor)
     property('jython.micro_version', micro)

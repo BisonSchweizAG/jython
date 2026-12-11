@@ -507,7 +507,7 @@ ${build.git.status}
         <condition property="build.git.is_tagged">
             <and>
                 <istrue value="${git.present}" />
-                <equals arg1="${build.git.tag}" arg2="tags/v${jython.release}" />
+                <equals arg1="${build.git.tag}" arg2="tags/bisonrelease/${jython.release}" />
             </and>
         </condition>
     </target>

@@ -101,8 +101,8 @@ Authentication and repository endpoints can be configured using Gradle project p
 - configure Artifactory credentials via `~/.gradle/gradle.properties` (or `-P` flags)
 - make sure that `-Xlint:unchecked` only spits out warnings in `PythonParser.java`
 - make sure your local copy is clean (`git status` should display `nothing to commit, working tree clean`)
-- `git tag -a v2.7.x -m "Jython version 2.7.x"`
-- `git push origin v2.7.x`
+- `git tag -a bisonrelease/2.7.x -m "Jython version 2.7.x"`
+- `git push origin bisonrelease/2.7.x`
 - `./gradlew clean publishToArtifactory`
   - This automatically packages and uploads all four release artifacts (`jython-2.7.x.jar`, `jython-2.7.x-sources.jar`, `jython-2.7.x-javadoc.jar`, and `jython-2.7.x.pom`) directly to Artifactory.
 - prepare for the next version by increasing the `baseVersion` in `build.gradle` and by starting the next section in `releaseNotes.md`
