@@ -3,6 +3,7 @@
 ## Changes (in no particular order)
 
 - Improve coverage of version comparisons between gradle and ant
+- Switch to a new tag naming scheme `release/2.7.x`
 - Use a more modern jarjar implementation
 
 
