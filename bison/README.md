@@ -30,6 +30,7 @@
 - the ant build fails if build.xml has different versions than build.gradle
 - use the latest gradle wrapper
 - use a recent version of jline
+- use a more modern jarjar implementation
 
 # Pull Requests
 Renovations triggered by dependabot result in a new dependabot branch with pull request.

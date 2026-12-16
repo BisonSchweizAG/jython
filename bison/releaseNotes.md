@@ -4,27 +4,30 @@
 
 - Improve coverage of version comparisons between gradle and ant
 - Switch to a new tag naming scheme `release/2.7.x`
+- Use a more modern jarjar implementation
 
 
 ## Dependency Updates
 
-| Artifact         | Initial Version | Current Version |
+| Artifact       | Initial Version | Current Version |
 | ---------------- | --------------  | --------------- |
 | ant              | 1.10.18         |                 |
 | asm              | 9.11.1          |                 |
+| assertj          |                 | 3.27.7          |
 | bouncycastle     | 1.87            |                 |
 | commons-compress | 1.28.0          |                 |
 | commons-io       | 2.22.0          |                 |
-| gradle           | 9.9.3           |            |
+| gradle           | 9.9.3           | 9.9.4           |
 | guava            | 33.8.0-jre      |                 |
 | icu4j            | 79.1            |                 |
 | informix jdbc    | 15.0.1.4        |                 |
+| jarjar           | 1.7.2           | 1.18.1          |
 | jffi             | 1.4.7           |                 |
 | jline            | 4.7.1           |                 |
 | jnr-constants    | 0.11.4          |                 |
 | jnr-ffi          | 2.3.7           |                 |
 | jnr-posix        | 3.2.9           |                 |
-| junit            | 6.1.3          |                 |
+| junit            | 6.1.3           |                 |
 | netty            | 4.2.21.Final    | 4.2.22.Final    |
 | ojdbc8           | 23.26.4.0.0     |                 |
 
